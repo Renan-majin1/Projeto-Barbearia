@@ -48,9 +48,8 @@ class BarbeiroServiceTest {
 
         // ASSERT
         assertThat(response).isNotNull();  
-        assertThat(response.getNome()).isEqualTo("Renann"); 
+        assertThat(response.getNome()).isEqualTo("Renan"); 
     }
-
 
     @Test
     void deveLancarErroQuandoTelefoneJaExistir() {
