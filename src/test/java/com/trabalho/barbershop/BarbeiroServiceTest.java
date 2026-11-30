@@ -51,6 +51,7 @@ class BarbeiroServiceTest {
         assertThat(response.getNome()).isEqualTo("Renann"); 
     }
 
+    
 
     @Test
     void deveLancarErroQuandoTelefoneJaExistir() {
